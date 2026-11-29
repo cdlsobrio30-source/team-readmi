@@ -7,6 +7,10 @@ We are PSHS Students in Grade 9
 |--------|--------|------------------|
 | Charles Dean L. Sobrio  | Student A  | cdlsobrio30-source  |
 | Von Mark B. Marcelino  | Student B  | VonMarkSRC30  |
+## Tools We Use
+- VS Code
+- Git
+- Github
 ## Contact
 Ask us questions through the Issues tab.
 ## Learning Goals
