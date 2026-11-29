@@ -12,8 +12,8 @@ We are PSHS Students in Grade 9
 ## Members
 | Name  | Role  | GitHub Username  |
 |--------|--------|------------------|
-| Charles Dean L. Sobrio  | Student A  | cdlsobrio30-source  |
-| Von Mark B. Marcelino  | Student B  | VonMarkSRC30  |
+| Charles Dean L. Sobrio  | Student A  | [Charles](https://github.com/cdlsobrio30-source)  |
+| Von Mark B. Marcelino  | Student B  | [Von](https://github.com/VonMarkSRC30)  |
 ## Tools We Use
 - VS Code
 - Git
