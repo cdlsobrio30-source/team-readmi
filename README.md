@@ -1,6 +1,6 @@
 # CharlesVonn
 ## About
-This repository is for our branching and merge conflict activity.
+We are enrolled in STEM, Grade 9, Section Sodium 
 ## Members
 | Name  | Role  | GitHub Username  |
 |--------|--------|------------------|
