@@ -1,6 +1,6 @@
 # CharlesVonn
 ## About
-This repository is for our branching and merge conflict activity.
+We are PSHS Students in Grade 9
 ## Members
 | Name  | Role  | GitHub Username  |
 |--------|--------|------------------|
