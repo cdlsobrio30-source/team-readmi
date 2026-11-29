@@ -11,6 +11,11 @@ We are PSHS Students in Grade 9
 - VS Code
 - Git
 - Github
+## Meeting Schedule
+| Day | Time |
+|------|------|
+| Monday | 4:15 PM |
+| Friday | 12:10 PM |
 ## Contact
 Ask us questions through the Issues tab.
 ## Learning Goals
