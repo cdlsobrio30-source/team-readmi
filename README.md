@@ -7,6 +7,11 @@ We are PSHS Students in Grade 9
 |--------|--------|------------------|
 | Charles Dean L. Sobrio  | Student A  | cdlsobrio30-source  |
 | Von Mark B. Marcelino  | Student B  | VonMarkSRC30  |
+## Meeting Schedule
+| Day | Time |
+|------|------|
+| Monday | 4:15 PM |
+| Friday | 12:10 PM |
 ## Contact
 Ask us questions through the Issues tab.
 ## Learning Goals
