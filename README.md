@@ -1,5 +1,6 @@
 # CharlesVonn
 ## About
+We are enrolled in STEM, Grade 9, Section Sodium, 
 We are PSHS Students in Grade 9
 ## Members
 | Name  | Role  | GitHub Username  |
